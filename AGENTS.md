@@ -23,7 +23,7 @@ This file provides context for AI coding agents working in this repository.
 
 ## Technology Stack
 
-- **Runtime**: Go 1.27.4+
+- **Runtime**: Go 1.27.5+
 - **MCP SDK**: `github.com/modelcontextprotocol/go-sdk`
 - **HTTP Server**: net/http (stdlib)
 - **Formatter**: gofmt (built-in)
