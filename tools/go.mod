@@ -1,6 +1,6 @@
 module github.com/SamMorrowDrums/mcp-go-starter/tools
 
-go 1.27.4
+go 1.27.5
 
 tool (
 	github.com/air-verse/air
